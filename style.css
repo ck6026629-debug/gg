@@ -1,0 +1,237 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #171717;
+}
+
+.navigation {
+    min-height: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 12px 24px;
+    background: #fff;
+}
+
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 38px;
+}
+
+.brand {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.nav-left ul {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    list-style: none;
+}
+
+.nav-left ul li a {
+    color: #171717;
+    text-decoration: none;
+}
+
+.nav-left ul li a:hover {
+    color: #d00000;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.form-input {
+    padding: 8px 10px;
+    border: 1px solid #777;
+    border-radius: 4px;
+    font-size: 14px;
+}
+.color{
+    color: red;
+    
+}
+
+.nav-search {
+    padding: 8px 12px;
+    border: 1px solid #222;
+    border-radius: 8px;
+    cursor: pointer;
+    background: #fff;
+}
+
+.nav-search:hover {
+    color: #fff;
+    background: #1746c7;
+}
+
+.container {
+    width: 100%;
+    min-height: 90vh;
+    padding: 30px 16px;
+    background:
+        linear-gradient(rgba(137, 121, 121, .80), rgba(50, 0, 0, .80)),
+        url("https://cdn.pixabay.com/photo/2026/12/02/09/23/09-23-50-814_1280.jpg") center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.form-box {
+    width: min(100%, 570px);
+    padding: 48px 48px 38px;
+    background: #fff;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, .22);
+}
+
+.form-box h1 {
+    margin-bottom: 38px;
+    color: #d00000;
+    font-size: 32px;
+}
+
+.input-group {
+    min-height: 200px;
+}
+a{
+    text-decoration: none;
+}
+a .hover{
+    text-decoration: none;
+}
+
+.input-field {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 15px 0;
+    padding: 0 12px;
+    background: #f2f2f2;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    overflow: hidden;
+    transition: opacity .2s ease, max-height .35s ease, margin .35s ease;
+    max-height: 65px;
+}
+
+.input-field i {
+    color: #555;
+}
+
+.form-box input {
+    width: 100%;
+    min-width: 0;
+    padding: 18px 8px;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    font-size: 15px;
+}
+
+.is-hidden {
+    display: none !important;
+}
+
+.forgot {
+    margin: 4px 0 22px;
+    text-align: left;
+    font-size: 14px;
+    
+}
+
+.forgot a {
+    color: #1746c7;
+    text-decoration: none;
+}
+
+.form-actions {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.form-actions button {
+    flex: 1;
+    min-height: 42px;
+    padding: 9px 12px;
+    border: 0;
+    border-radius: 5px;
+    background: #d00000;
+    color: #fff;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background .2s ease;
+}
+
+.form-actions button:hover {
+    background: #1746c7;
+}
+
+.form-actions .secondary {
+    background: rgb(216, 9, 9);
+}
+
+.form-actions .secondary:hover {
+    background:blue;
+}
+
+.message {
+    min-height: 22px;
+    margin-top: 16px;
+    font-size: 14px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.message.error { color: #c00000; }
+.message.success { color: #087a32; }
+.message.info { color: #333; }
+
+.footer {
+    min-height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px;
+    background: #d00000;
+    color: #fff;
+    text-align: center;
+}
+
+@media (max-width: 650px) {
+    .navigation {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+    .nav-left {
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+    .nav-left ul {
+        flex-wrap: wrap;
+        gap: 14px;
+    }
+    .nav-right {
+        width: 100%;
+    }
+    .form-input {
+        flex: 1;
+    }
+    .form-box {
+        padding: 34px 22px 28px;
+    }
+}

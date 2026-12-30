@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forgot Password</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+        <section class="form-box">
+
+            <h1 id="title">Forgot Password</h1>
+
+            <form id="forgot-form">
+            <div class="input-field">
+             <input type="text" id="name" placeholder="Enter your name " required>  
+            </div>  
+            <div class="input-field">
+            <input type="email" id="email" placeholder="Enter Email" required>
+            </div>
+        
+            <div class="form-actions">
+            <button type="submit">Send OTP</button>
+            </div>
+            <div id="otp-section" style="display:none;">
+
+            <input type="text" id="otp" placeholder="Enter OTP" maxlength="6">
+
+            <input type="password" id="new-password" placeholder="Enter New Password">
+
+            <input type="password" id="confirm-password" placeholder="Confirm New Password">
+
+        <button type="button" id="verify-otp">
+            Reset Password
+        </button>
+
+    </div>
+
+    <p id="message"></p>
+
+</form>
+            <br>
+            
+                <button class="form-actions" style="color:red; background: red; border-radius: 10px;">
+                <a href="index.html">Back to Login</a>
+                </button>
+
+            <p id="message"></p>
+
+        </section>
+    </main>
+
+    <script src="forgot.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up / Login</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    <nav class="navigation">
+        <div class="nav-left">
+            <span class="brand">Account</span>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </div>
+        <div class="nav-right">
+            <input class="form-input" type="search" placeholder="Search..." aria-label="Search">
+            <button class="nav-search" type="button">Search</button>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section class="form-box">
+            <h1 id="title">Sign Up</h1>
+
+            <form id="auth" novalidate>
+                <div class="input-group">
+                    <div class="input-field" id="namefield">
+                        <i class="fa-solid fa-user" aria-hidden="true"></i>
+                        <input id="name" type="text" placeholder="Enter your name" autocomplete="name" required>
+                    </div>
+
+                    <div class="input-field">
+                        <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                        <input id="email" type="email" placeholder="Email address" autocomplete="email" required>
+                    </div>
+
+                    <div class="input-field" id="password-field">
+                        <i class="fa-solid fa-lock" aria-hidden="true"></i>
+                        <input id="password" type="password" placeholder="Enter your password" autocomplete="current-password" required>
+                    </div>
+
+                    <div class="input-field is-hidden" id="otp-field">
+                        <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+                        <input id="otp" type="text" inputmode="numeric" maxlength="6"
+                               placeholder="Enter digit OTP" autocomplete="one-time-code">
+                    </div>
+                </div>
+
+                <p class="forgot"><a href="forgot.html" id="forgot-link" target="_blank">Forgot Password?</a></p>
+
+                <div class="form-actions">
+                    <button type="submit" id="sin">Sign Up</button>
+                    <button type="button" id="sup" class="secondary">Login</button>
+                </div>
+                <p id="message" class="message" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Your Company. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
